@@ -1,5 +1,24 @@
 [
   {
+    "title": "OpenTadpole",
+    "description": "A virtual tadpole steered by a spiking neural network",
+    "preview": "previews/opentadpole.webp",
+    "previewAlt": "A tadpole swimming through currents of multicolored ink",
+    "links": [
+      {
+        "type": "page",
+        "label": "Page",
+        "url": "/OpenTadpole-Web/",
+        "primary": true
+      },
+      {
+        "type": "source",
+        "label": "Source",
+        "url": "https://github.com/BelkinAndrey/OpenTadpole-Web"
+      }
+    ]
+  },
+  {
     "title": "Spiking Bug",
     "description": "Spiking neural network agent in a live arena",
     "preview": "previews/bug_web.gif",
