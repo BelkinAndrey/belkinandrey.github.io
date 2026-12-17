@@ -2,7 +2,7 @@
   {
     "title": "OpenElegans",
     "description": "Explore how a neural circuit guides C. elegans across agar",
-    "preview": "previews/openelegans.webp",
+    "preview": "previews/openelegans-agar.webp",
     "previewAlt": "A simulated C. elegans crawling across agar and leaving a winding groove",
     "links": [
       {
