@@ -1,5 +1,24 @@
 [
   {
+    "title": "OpenElegans",
+    "description": "Explore how a neural circuit guides C. elegans across agar",
+    "preview": "previews/openelegans.webp",
+    "previewAlt": "A simulated C. elegans crawling across agar and leaving a winding groove",
+    "links": [
+      {
+        "type": "page",
+        "label": "Page",
+        "url": "/OpenElegans/",
+        "primary": true
+      },
+      {
+        "type": "source",
+        "label": "Source",
+        "url": "https://github.com/BelkinAndrey/OpenElegans"
+      }
+    ]
+  },
+  {
     "title": "OpenTadpole",
     "description": "A virtual tadpole steered by a spiking neural network",
     "preview": "previews/opentadpole.webp",
